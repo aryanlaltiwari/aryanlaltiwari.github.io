@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4c58c"/><stop offset="1" stop-color="#b58a4e"/></linearGradient></defs>
+<circle cx="110" cy="110" r="101" fill="#101c2c"/>
+<circle cx="110" cy="110" r="96" fill="none" stroke="url(#g)" stroke-width="3"/>
+<circle cx="110" cy="110" r="82" fill="none" stroke="#c6a46a" stroke-opacity=".32" stroke-width="1.5"/>
+<g fill="url(#g)">
+<rect x="39" y="83" width="10" height="54" rx="3"/><rect x="53" y="73" width="13" height="74" rx="3"/>
+<rect x="157" y="73" width="13" height="74" rx="3"/><rect x="171" y="83" width="10" height="54" rx="3"/>
+<rect x="64" y="104" width="92" height="12" rx="5"/>
+</g>
+<path d="M81 151 L109 69 L139 151 M92 121 H127" fill="none" stroke="#f4f1eb" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="178" text-anchor="middle" fill="#f4f1eb" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">ARYAN LAL</text>
+</svg>
